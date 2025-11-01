@@ -1,4 +1,7 @@
-# Developed by dnoobnerd [https://dnoobnerd.netlify.app]    Made with Streamlit
+# to Start this project
+#  cd "C:\Users\Ajay Kumar\AI-Resume-Analyzer\App"
+# ..\venvapp\Scripts\activate
+#streamlit run App.py
 
 
 ###### Packages Used ######
